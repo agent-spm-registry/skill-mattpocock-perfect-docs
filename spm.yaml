@@ -1,0 +1,13 @@
+name: "perfect-docs"
+scope: "@mattpocock"
+version: "1.0.0"
+description: "The target state for a library's documentation site: quick starts, Learn, Guides and Reference, one home per fact, concepts taught in learning-graph order, every code example checked against the source, every export covered, rigorous cross-links, redirects for every moved URL. Use when writing, rest"
+license: "MIT"
+author: "mattpocock"
+entry: "SKILL.md"
+upstream:
+  repo: "mattpocock/skills"
+  branch: "main"
+  path: "skills/in-progress/perfect-docs"
+  commit: "fe3b143d813e0d9f0b22531e4e4c5f239745d643"
+  url: "https://github.com/mattpocock/skills/tree/main/skills/in-progress/perfect-docs"
